@@ -138,7 +138,7 @@ textarea:focus-visible {
   padding: 8px 16px;
   border: 2px solid var(--cinza-escuro);
   border-radius: 20px;
-  background: #1ba300c7;
+  background: var(--verde);
   color: #ffffff;
   font-size: 15px;
   cursor: pointer;
